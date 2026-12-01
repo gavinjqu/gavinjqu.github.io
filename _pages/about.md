@@ -6,7 +6,7 @@ subtitle: MSc Economics | Aspiring PhD Researcher
 
 profile:
   align: right
-  image: profile_pic.jpeg
+  image: profile_pic.jpg
   image_circular: false
 
 selected_papers: false
