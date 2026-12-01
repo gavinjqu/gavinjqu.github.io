@@ -28,16 +28,17 @@ I am **Gavin Qu**, and I write about the **Economics and Statistics** of everyda
 ### What I Do
 
 My interests are broad and include:
-- Labor and Health Economics
+- Health and Labor Economics
 - Causal Inference
 - Machine Learning
 - Open Source
 
 ### Research Approach
 
-I apply the scientific method to study human behavior through the abstractions of markets, firms, and economies. My work in labor economics sits at the intersection of education and health. 
+My current research and project encompass health and labor economics, with education as an additional dimension. 
+
 I am driven by the 'why' behind humanities and social science, using causal inference and policy evaluation to develop equitable solutions and enrich our understanding of humanity. 
 
 ### More About Me
 
-I'm passionate about the intersection of technology and social sciences, using data to ask sharp questions about the mundane and the anomalous. When I'm not in the terminal, you can find me reading or hiking through the Pacific Northwest. 
+When I'm not at my desk, you can find me reading or hiking through the Pacific Northwest. 
