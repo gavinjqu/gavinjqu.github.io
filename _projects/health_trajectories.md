@@ -1,13 +1,13 @@
 ---
 layout: page
-title: "From Medical Charts to Market Forces"
+title: "From Medical Charts to Market Forces: How Health Types Shape Labour-Market Outcomes"
 description: "MSc thesis: how health types shape labour-market outcomes. K-means clustering of frailty trajectories in UK panel data, and whether the resulting types predict labour-market outcomes after age 60."
 img: assets/img/health_types_frailty.webp
 importance: 1
-category: research
+category: theses
+status: "MSc thesis, University of Essex, 2024 · Advisor: David Zentler-Munro"
+pdf: /assets/pdf/Qu_MSc_thesis.pdf
 ---
-
-**From Medical Charts to Market Forces: How Health Types Shape Labour-Market Outcomes**
 
 MSc thesis, University of Essex, November 2024 (this version September 2026). Advisor: David Zentler-Munro.
 

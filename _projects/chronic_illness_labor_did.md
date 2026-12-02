@@ -4,7 +4,8 @@ title: Health Shocks and Labour-Market Outcomes
 description: "Extension of my MSc thesis: the labour-market cost of a first heart attack, stroke, or cancer, separating mortality from labour supply with a staggered, continuous-dose difference-in-differences design."
 img:
 importance: 2
-category: research
+category: working-papers
+status: "Working paper, 2026 · Advisor: David Zentler-Munro"
 ---
 
 Independent research extending my [MSc thesis on health types](/projects/health_trajectories/), 2026. Advisor: David Zentler-Munro.

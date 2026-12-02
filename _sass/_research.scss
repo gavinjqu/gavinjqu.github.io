@@ -1,0 +1,89 @@
+/*******************************************************************************
+ * Research & public goods list styles (title / status / links / abstract)
+ ******************************************************************************/
+
+.research-list {
+  h2.research-section {
+    font-size: 1.5rem;
+    margin-top: 2.25rem;
+    margin-bottom: 1rem;
+    padding-bottom: 0.35rem;
+    border-bottom: 1px solid var(--global-divider-color);
+  }
+
+  h2.research-section:first-child {
+    margin-top: 0.5rem;
+  }
+
+  .research-entry {
+    margin-bottom: 1.4rem;
+  }
+
+  h3.research-title {
+    font-size: 1.1rem;
+    font-weight: 600;
+    margin-bottom: 0.2rem;
+
+    a {
+      color: var(--global-theme-color);
+    }
+  }
+
+  .research-status,
+  .research-coauthors {
+    font-size: 0.95rem;
+    color: var(--global-text-color-light);
+  }
+
+  .research-status {
+    font-style: italic;
+  }
+
+  .research-description {
+    font-size: 0.95rem;
+  }
+
+  .research-links {
+    font-size: 0.9rem;
+    margin-top: 0.2rem;
+
+    a {
+      cursor: pointer;
+    }
+  }
+
+  .research-abstract {
+    display: none;
+    font-size: 0.95rem;
+    margin-top: 0.5rem;
+    padding: 0.6rem 0.8rem;
+    border-left: 2px solid var(--global-theme-color);
+  }
+
+  .research-abstract.open {
+    display: block;
+  }
+
+  ul.research-posts {
+    list-style: none;
+    padding-left: 0;
+
+    li {
+      display: flex;
+      gap: 1rem;
+      margin-bottom: 0.45rem;
+    }
+
+    .post-date {
+      flex: 0 0 5.5rem;
+      color: var(--global-text-color-light);
+      font-size: 0.9rem;
+      padding-top: 0.1rem;
+    }
+
+    .post-source {
+      font-size: 0.8rem;
+      color: var(--global-text-color-light);
+    }
+  }
+}

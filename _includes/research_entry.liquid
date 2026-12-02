@@ -1,0 +1,44 @@
+{% comment %}
+  One entry in the style of an economist's research page:
+  linked title, status/venue line, optional coauthors, then a row of links.
+  Front matter read from the entry (all optional except title):
+    status, coauthors (list of {name, url}), pdf, slides, github, website,
+    hide_abstract (true to skip the abstract toggle), external (true: title links to website/github, description shown inline)
+{% endcomment %}
+{% assign e = include.entry %}
+{% assign toggle_abstract = true %}
+{% if e.hide_abstract or e.external %}{% assign toggle_abstract = false %}{% endif %}
+{% if e.external %}
+  {% assign title_url = e.website | default: e.github %}
+{% else %}
+  {% assign title_url = e.url | relative_url %}
+{% endif %}
+<div class="research-entry">
+  <h3 class="research-title">
+    <a href="{{ title_url }}"{% if e.external %} target="_blank" rel="noopener"{% endif %}>{{ e.title }}</a>
+  </h3>
+  {% if e.status %}<div class="research-status">{{ e.status }}</div>{% endif %}
+  {% if e.external and e.description %}<div class="research-description">{{ e.description }}</div>{% endif %}
+  {% if e.coauthors %}
+  <div class="research-coauthors">with
+    {% for c in e.coauthors %}{% if forloop.last and forloop.length > 1 %} and {% elsif forloop.index > 1 %}, {% endif %}{% if c.url %}<a href="{{ c.url }}" target="_blank" rel="noopener">{{ c.name }}</a>{% else %}{{ c.name }}{% endif %}{% endfor %}
+  </div>
+  {% endif %}
+  {% capture links %}
+    {% if toggle_abstract %}<a class="research-abstract-toggle" role="button" tabindex="0">Abstract</a>|{% endif %}
+    {% if e.pdf %}<a href="{{ e.pdf | relative_url }}" target="_blank" rel="noopener">Paper</a>|{% endif %}
+    {% if e.slides %}<a href="{{ e.slides | relative_url }}" target="_blank" rel="noopener">Slides</a>|{% endif %}
+    {% if e.github %}<a href="{{ e.github }}" target="_blank" rel="noopener">GitHub</a>|{% endif %}
+    {% if e.website %}<a href="{{ e.website }}" target="_blank" rel="noopener">Website</a>|{% endif %}
+    {% if e.external and e.content.size > 50 %}<a href="{{ e.url | relative_url }}">Details</a>|{% endif %}
+  {% endcapture %}
+  {% assign link_list = links | strip | split: "|" %}
+  {% if link_list.size > 0 %}
+  <div class="research-links">
+    {% assign n = 0 %}{% for raw in link_list %}{% assign l = raw | strip %}{% if l != "" %}{% if n > 0 %} &bull; {% endif %}[{{ l }}]{% assign n = n | plus: 1 %}{% endif %}{% endfor %}
+  </div>
+  {% endif %}
+  {% if toggle_abstract %}
+  <div class="research-abstract">{{ e.description }}</div>
+  {% endif %}
+</div>

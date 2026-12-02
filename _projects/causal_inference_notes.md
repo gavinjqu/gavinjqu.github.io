@@ -4,7 +4,8 @@ title: Causal Inference Methods in Economics
 description: Python reimplementations of classic causal inference papers — randomized experiments, matching, difference-in-differences, instrumental variables, and regression discontinuity.
 img:
 importance: 2
-category: data-science
+category: github
+external: true
 github: https://github.com/gavinjqu/causal-inference-notes
 ---
 

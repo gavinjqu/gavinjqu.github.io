@@ -4,7 +4,9 @@ title: Advice for PhD Students in Economics
 description: A community-driven, open-source resource hub for economics PhD and predoc applicants, with advice through to the job market.
 img:
 importance: 2
-category: web
+category: github
+external: true
+website: https://gavinjqu.github.io/econ-phd-advice/
 github: https://github.com/gavinjqu/econ-phd-advice
 ---
 

@@ -23,11 +23,13 @@ latest_posts:
 
 I am **Gavin Qu**, and I write about the **Economics and Statistics** of everyday life!
 
+<a href="/assets/pdf/Gavin_Qu_CV.pdf" target="_blank" rel="noopener"><i class="fa-solid fa-file-pdf"></i> Download my CV (PDF)</a>
+
 ---
 
 ### What I Do
 
-My interests are broad and include:
+My interests are include:
 - Health and Labor Economics
 - Causal Inference
 - Machine Learning

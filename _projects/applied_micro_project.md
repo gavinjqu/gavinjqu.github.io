@@ -4,7 +4,9 @@ title: Independent Project in Applied Microeconomics
 description: Forthcoming.
 img:
 importance: 3
-category: research
+category: work-in-progress
+status: In progress
+hide_abstract: true
 ---
 
 *Forthcoming. Details to be added.*
