@@ -9,19 +9,19 @@ ninja.data = [{
     handler: () => {
       window.location.href = "/";
     },
-  },{id: "nav-blog",
-          title: "blog",
-          description: "",
+  },{id: "nav-research",
+          title: "research",
+          description: "Working papers, ongoing work, theses, and presentations in health and labour economics.",
           section: "Navigation",
           handler: () => {
-            window.location.href = "/blog/";
+            window.location.href = "/research/";
           },
-        },{id: "nav-projects-amp-research",
-          title: "projects &amp; research",
-          description: "Ongoing research and side projects in economics, data science, and web development.",
+        },{id: "nav-public-goods",
+          title: "public goods",
+          description: "Writing and open-source resources for economists and economics students.",
           section: "Navigation",
           handler: () => {
-            window.location.href = "/projects/";
+            window.location.href = "/public-goods/";
           },
         },{id: "nav-cv",
           title: "CV",
@@ -154,8 +154,8 @@ ninja.data = [{
           description: "A community-driven, open-source resource hub for economics PhD and predoc applicants, with advice through to the job market.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/econ_phd_advice/";
-            },},{id: "projects-from-medical-charts-to-market-forces",
-          title: 'From Medical Charts to Market Forces',
+            },},{id: "projects-from-medical-charts-to-market-forces-how-health-types-shape-labour-market-outcomes",
+          title: 'From Medical Charts to Market Forces: How Health Types Shape Labour-Market Outcomes',
           description: "MSc thesis: how health types shape labour-market outcomes. K-means clustering of frailty trajectories in UK panel data, and whether the resulting types predict labour-market outcomes after age 60.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/health_trajectories/";
