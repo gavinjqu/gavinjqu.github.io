@@ -1,6 +1,6 @@
 ---
 layout: page
-title: Advice for PhD Students in Economics
+title: Advice and Resources for Students in Economics
 description: A community-driven, open-source resource hub for economics PhD and predoc applicants, with advice through to the job market.
 img:
 importance: 2
