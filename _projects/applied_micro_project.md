@@ -1,6 +1,6 @@
 ---
 layout: page
-title: Independent Project in Applied Microeconomics
+title: Geographic Variation in Specialty Coffee Across U.S. Markets
 description: Forthcoming.
 img:
 importance: 3
