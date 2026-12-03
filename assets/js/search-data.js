@@ -129,12 +129,7 @@ ninja.data = [{
             window.open("https://gavinq.substack.com/p/first-attempt-at-economic-research", "_blank");
           
         },
-      },{id: "projects-geographic-variation-in-specialty-coffee-across-u-s-markets",
-          title: 'Geographic Variation in Specialty Coffee Across U.S. Markets',
-          description: "Forthcoming.",
-          section: "Projects",handler: () => {
-              window.location.href = "/projects/applied_micro_project/";
-            },},{id: "projects-causal-inference-methods-in-economics",
+      },{id: "projects-causal-inference-methods-in-economics",
           title: 'Causal Inference Methods in Economics',
           description: "Python reimplementations of classic causal inference papers — randomized experiments, matching, difference-in-differences, instrumental variables, and regression discontinuity.",
           section: "Projects",handler: () => {
@@ -156,7 +151,7 @@ ninja.data = [{
               window.location.href = "/projects/econ_phd_advice/";
             },},{id: "projects-from-medical-charts-to-market-forces-how-health-types-shape-labour-market-outcomes",
           title: 'From Medical Charts to Market Forces: How Health Types Shape Labour-Market Outcomes',
-          description: "MSc thesis: how health types shape labour-market outcomes. K-means clustering of frailty trajectories in UK panel data, and whether the resulting types predict labour-market outcomes after age 60.",
+          description: "Standard labour-economics models treat health status as static measurements and impose thresholds on continuous values. I instead use an unsupervised machine learning method (k-means clustering) to identify latent health types on individuals&#39; frailty trajectories in pre-retirement years (52–60). Four dynamic health types emerge: a Resilient type (61.3%) with the lowest mean frailty; a Mild type (29.1%) with elevated frailty; a Frail type (8.8%) with a more persistently high frailty level, and a Rapid Decline type (0.7%) that diverges sharply in gradient from the previous three. Descriptively, the more frail types display lower employment, lower earnings, and lower educational qualification than the more resilient types. I find that these latent health types have significant predictive power for future frailty beyond the baseline at age 52, but most of that information is the trajectory&#39;s endpoint: conditional on frailty at 60, they add little for employment, retirement, pay or hours. Long-term sickness and disability is the exception, where the types retain predictive power against every benchmark and on held-out individuals; implying health states may be more consequential than health trajectories in determining key labour supply decisions.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/health_trajectories/";
             },},{id: "projects-math-amp-econ-latex-template",
@@ -169,6 +164,11 @@ ninja.data = [{
           description: "Academic portfolio and blog built with Jekyll and al-folio",
           section: "Projects",handler: () => {
               window.location.href = "/projects/portfolio_site/";
+            },},{id: "projects-geographic-variation-in-specialty-coffee-across-u-s-markets",
+          title: 'Geographic Variation in Specialty Coffee Across U.S. Markets',
+          description: "Forthcoming.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/specialty_coffee_geography/";
             },},{
         id: 'social-github',
         title: 'GitHub',
