@@ -1,7 +1,7 @@
 ---
 layout: page
 title: "From Medical Charts to Market Forces: How Health Types Shape Labour-Market Outcomes"
-description: "MSc thesis: how health types shape labour-market outcomes. K-means clustering of frailty trajectories in UK panel data, and whether the resulting types predict labour-market outcomes after age 60."
+description: "Standard labour-economics models treat health status as static measurements and impose thresholds on continuous values. I instead use an unsupervised machine learning method (k-means clustering) to identify latent health types on individuals' frailty trajectories in pre-retirement years (52–60). Four dynamic health types emerge: a Resilient type (61.3%) with the lowest mean frailty; a Mild type (29.1%) with elevated frailty; a Frail type (8.8%) with a more persistently high frailty level, and a Rapid Decline type (0.7%) that diverges sharply in gradient from the previous three. Descriptively, the more frail types display lower employment, lower earnings, and lower educational qualification than the more resilient types. I find that these latent health types have significant predictive power for future frailty beyond the baseline at age 52, but most of that information is the trajectory's endpoint: conditional on frailty at 60, they add little for employment, retirement, pay or hours. Long-term sickness and disability is the exception, where the types retain predictive power against every benchmark and on held-out individuals; implying health states may be more consequential than health trajectories in determining key labour supply decisions."
 img: assets/img/health_types_frailty.webp
 importance: 1
 category: theses
