@@ -129,8 +129,8 @@ ninja.data = [{
             window.open("https://gavinq.substack.com/p/first-attempt-at-economic-research", "_blank");
           
         },
-      },{id: "projects-independent-project-in-applied-microeconomics",
-          title: 'Independent Project in Applied Microeconomics',
+      },{id: "projects-geographic-variation-in-specialty-coffee-across-u-s-markets",
+          title: 'Geographic Variation in Specialty Coffee Across U.S. Markets',
           description: "Forthcoming.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/applied_micro_project/";
