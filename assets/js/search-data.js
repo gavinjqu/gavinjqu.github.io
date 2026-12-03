@@ -144,8 +144,8 @@ ninja.data = [{
           description: "Scrapes and structures economics PhD placement data from 75 top US programs (1987–2025) into a versioned, queryable SQLite database for analyzing hiring trends and sector breakdowns.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/econ_job_market/";
-            },},{id: "projects-advice-for-phd-students-in-economics",
-          title: 'Advice for PhD Students in Economics',
+            },},{id: "projects-advice-and-resources-for-students-in-economics",
+          title: 'Advice and Resources for Students in Economics',
           description: "A community-driven, open-source resource hub for economics PhD and predoc applicants, with advice through to the job market.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/econ_phd_advice/";
