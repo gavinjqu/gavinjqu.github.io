@@ -30,7 +30,29 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/cv/";
           },
-        },{id: "post-what-anthropic-and-costco-got-right-about-human-psychology",
+        },{id: "post-the-game-theory-of-we-39-re-doomed-holiday-edition",
+        
+          title: 'The Game Theory of We&#39;re Doomed! (Holiday Edition) <svg width="1.2rem" height="1.2rem" top=".5rem" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><path d="M17 13.5v6H5v-12h6m3-3h6v6m0-6-9 9" class="icon_svg-stroke" stroke="#999" stroke-width="1.5" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round"></path></svg>',
+        
+        description: "And why Anthropic suddenly wants a hold on frontier AI development until January.",
+        section: "Posts",
+        handler: () => {
+          
+            window.open("https://gavinq.substack.com/p/the-game-theory-of-were-doomed-holiday", "_blank");
+          
+        },
+      },{id: "post-on-predictions-and-inference",
+        
+          title: 'On Predictions and Inference <svg width="1.2rem" height="1.2rem" top=".5rem" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><path d="M17 13.5v6H5v-12h6m3-3h6v6m0-6-9 9" class="icon_svg-stroke" stroke="#999" stroke-width="1.5" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round"></path></svg>',
+        
+        description: "And that time I misread it as &quot;casual inference.&quot;",
+        section: "Posts",
+        handler: () => {
+          
+            window.open("https://gavinq.substack.com/p/on-predictions-and-inference", "_blank");
+          
+        },
+      },{id: "post-what-anthropic-and-costco-got-right-about-human-psychology",
         
           title: 'What Anthropic and Costco Got Right About Human Psychology <svg width="1.2rem" height="1.2rem" top=".5rem" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><path d="M17 13.5v6H5v-12h6m3-3h6v6m0-6-9 9" class="icon_svg-stroke" stroke="#999" stroke-width="1.5" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round"></path></svg>',
         
