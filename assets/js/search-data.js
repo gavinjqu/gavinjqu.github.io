@@ -186,11 +186,6 @@ ninja.data = [{
           description: "Academic portfolio and blog built with Jekyll and al-folio",
           section: "Projects",handler: () => {
               window.location.href = "/projects/portfolio_site/";
-            },},{id: "projects-geographic-variation-in-specialty-coffee-across-u-s-markets",
-          title: 'Geographic Variation in Specialty Coffee Across U.S. Markets',
-          description: "Forthcoming.",
-          section: "Projects",handler: () => {
-              window.location.href = "/projects/specialty_coffee_geography/";
             },},{
         id: 'social-github',
         title: 'GitHub',
