@@ -35,11 +35,15 @@ My interests are include:
 - Machine Learning
 - Open Source
 
+<br>
+
 ### Research Approach
 
 My current research and projects encompass health and labor economics. 
 
 I'm motivated by research and teaching that help society become more equitable, and by studying the 'why' behind social behavior in the health and labor markets, using causal inference and policy evaluation to deepen our understanding of humanity.  
+
+<br>
 
 ### More About Me
 
