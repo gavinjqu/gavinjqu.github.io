@@ -37,9 +37,9 @@ My interests are include:
 
 ### Research Approach
 
-My current research and project encompass health and labor economics, with education as an additional dimension. 
+My current research and projects encompass health and labor economics. 
 
-I am driven by the 'why' behind humanities and social science, using causal inference and policy evaluation to develop equitable solutions and enrich our understanding of humanity. 
+I'm motivated by research and teaching that help society become more equitable, and by studying the 'why' behind social behavior in the health and labor markets, using causal inference and policy evaluation to deepen our understanding of humanity.  
 
 ### More About Me
 
